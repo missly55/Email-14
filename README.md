@@ -1,8 +1,6 @@
-# Email-14
+## Email-14- Account-Verification-Investigation
 
 **Investigation Date:** December 8, 2026
-
-Email # 14: Account-Verification-Investigation
 
 Report Template
 
