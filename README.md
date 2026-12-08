@@ -28,7 +28,7 @@ Report Template
 On Sun, 26 July 2026, an email was received instructing the user to verify their account information. The email states that the recipient’s domain will be put on hold if the recipient’s account details is not verified. The message sense of urgency within the language of the email content, to the recipient to take action has a link expiration date 48 hours.
 
 **Who, What, When, Where, Why, How**
-*Who** - The email was received from `noreply[@]cngexpo[.]com`, and the recipient of this email was `training[@]mydfir[.]com`.
+ * Who  - The email was received from `noreply[@]cngexpo[.]com`, and the recipient of this email was `training[@]mydfir[.]com`.
  * What - An email was received from `noreply[@]cngexpo[.]com`. Within the email the sender asks the recipient to verify their account and warns that their domain will be locked if verification does not take place. A link was included within the message to verify the account with a 48 hours expiration period.
  * When - Sun, 26 Jul 2026 15:14:41 UTC.
  * Where - The email was sent to the `training[@]mydfir[.]com` mailbox and received by the mail server `srv7[.]swhc[.]ca`.
