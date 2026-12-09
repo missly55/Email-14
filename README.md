@@ -46,6 +46,8 @@ On Sun, 26 July 2026, an email was received instructing the user to verify their
 
 ![Malicious URL](screenshot/altmailer.png)
 
-
 ![Phishing URL](screenshot/Virustotal.png)
+
+
+![Redirects URL](screenshot/URL-5.png)
 
