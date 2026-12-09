@@ -43,11 +43,16 @@ On Sun, 26 July 2026, an email was received instructing the user to verify their
 
 **Analysis:**
 
-
 ![Malicious URL](screenshot/altmailer.png)
 
 ![Phishing URL](screenshot/Virustotal.png)
 
-
 ![Redirects URL](screenshot/URL-5.png)
+
+**Results**
+Based on the results from VirusTotal and urlscan.io, along with the email content, which used urgency and a deadline to get the recipient to verify their account, I would classify this email as phishing.
+
+**Verdict:** True Positive – Phishing.
+
+**Recommendation:** Block the domain altmailer[.]net.
 
