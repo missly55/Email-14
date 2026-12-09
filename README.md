@@ -40,3 +40,12 @@ On Sun, 26 July 2026, an email was received instructing the user to verify their
 - Investigate the URLs using security tools to check their destinations.
 - Open links in an isolated environment so that malicious content will not affect other systems or resources.
 - Use threat intelligence tools to check whether the links have been identified as malicious.
+
+**Analysis:**
+
+
+![Malicious URL](screenshot/altmailer.png)
+
+
+![Phishing URL](screenshot/Virustotal.png)
+
