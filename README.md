@@ -12,9 +12,9 @@ Report Template
 - **Date:** Sun, 26 Jul 2026 15:14:41 +0000
 - **Recipient:** `training[@]mydfir[.]com`
 
-- **URL 1:** `hxxp://venaminebeauty[.]com/images/3ADo5PV.png`
-- **URL 2:** `hxxp://venaminebeauty[.]com/images/3AyGfAF.png`
-- **URL 3:** `hxxp://venaminebeauty[.]com/images/3ADzHQf.png`
+- **URL 1:** `hxxp://venaminebeauty[.]com/images/3ADo5PV[.]png`
+- **URL 2:** `hxxp://venaminebeauty[.]com/images/3AyGfAF[.]png`
+- **URL 3:** `hxxp://venaminebeauty[.]com/images/3ADzHQf[.]png`
 
 - **URL 4:** `hxxps://951k7s9t[.]r[.]eu-central-1[.]awstrack[.]me/L0/https:%2F%2Faltmailer[.]net%2Fwww.whc[.]ca%2F%3Frp=%2Fuser%2Fverify%2Fe5c0fa169f278a2f9246a87e630br70d/1/0107019f9efe1c05-9dad463d-bd45-4e5b-be66-027e5586ffef-000000/9o5CRkrR-PU3y_tJdU8pidqjHe8=258`
 - **URL 5:** `hxxps://951k7s9t[.]r[.]eu-central-1[.]awstrack[.]me/L0/https:%2F%2Faltmailer[.]net%2Fwww[.]whc[.]ca%2F%3Frp=%2Fuser%2Fverify%2Fe5c0fa169f278a2f9246a87e630br70d/2/0107019f9efe1c05-9dad463d-bd45-4e5b-be66-027e5586ffef-000000/3OH8CgV66pkq0Tt8Reh_Y2qlWFY=258`
