@@ -42,6 +42,9 @@ On Sun, 26 July 2026, an email was received instructing the user to verify their
 - Use threat intelligence tools to check whether the links have been identified as malicious.
 
 **Analysis:**
+**Indicator Examined:** 
+
+**Domain:** `altmailer[.]net`
 
 ![Malicious URL](screenshot/altmailer.png)
 
