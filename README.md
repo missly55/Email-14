@@ -2,7 +2,7 @@
 
 **Investigation Date:** December 8, 2026
 
-Reviewed the email headers, sender information, authentication results, URLs, and domain reputation. Also examined a follow-up email requesting participation through an additional link.
+Reviewed the sender information, email headers, URLs, and domain reputation. Investigated the account-verification request, including the urgency of the message and the results from URL and domain analysis.
 
 **Findings (What did you find)**
 
